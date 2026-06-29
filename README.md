@@ -1,4 +1,4 @@
-p align="center">
+<p align="center">
     <img width="400px" src="https://raw.githubusercontent.com/FluxML/Flux.jl/master/docs/src/assets/logo.png"/>
 </p>
 
